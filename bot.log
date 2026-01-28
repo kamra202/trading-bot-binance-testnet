@@ -1,0 +1,10 @@
+2026-01-28 12:26:47,372 | INFO | Order Request | BTCUSDT | BUY | MARKET | qty=0.01 | price=None
+2026-01-28 12:26:47,373 | INFO | Order Response | {'orderId': 100001, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': None}
+2026-01-28 12:27:02,734 | INFO | Order Request | BTCUSDT | SELL | LIMIT | qty=0.01 | price=50000.0
+2026-01-28 12:27:02,734 | INFO | Order Response | {'orderId': 100001, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 50000.0}
+2026-01-28 12:41:08,189 | INFO | Order Request | BTCUSDT | BUY | MARKET | qty=0.01 | price=None | stopPrice=None
+2026-01-28 12:41:08,190 | INFO | Order Response | {'orderId': 100002, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': None, 'stopPrice': None}
+2026-01-28 12:41:17,952 | INFO | Order Request | BTCUSDT | SELL | LIMIT | qty=0.01 | price=50000.0 | stopPrice=None
+2026-01-28 12:41:17,952 | INFO | Order Response | {'orderId': 100002, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 50000.0, 'stopPrice': None}
+2026-01-28 12:41:26,304 | INFO | Order Request | BTCUSDT | BUY | STOP_LIMIT | qty=0.01 | price=50000.0 | stopPrice=49500.0
+2026-01-28 12:41:26,304 | INFO | Order Response | {'orderId': 100002, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_LIMIT', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 50000.0, 'stopPrice': 49500.0}
